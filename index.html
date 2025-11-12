@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <title>Cosmatics Shop</title>
+</head>
+<body>
+    <header>
+        <div class="logo">skin-cosmetics</div>
+        <div class="liens">
+            <ul>
+                    <li><a href="#">Accueil</a></li>
+                    <li><a href="#">Produits</a></li>
+                    <li><a href="#">Soins de la peau</a></li>
+                    <li><a href="#">Makeup</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+        </div>
+        <div class="cart">
+            <i class="fa-solid fa-cart-shopping cart-icon"></i>
+            <span class="number" id="cart-count">0</span>
+            <span class="panier">Panier</span>
+        </div>
+    </header>
+    
+    <section class="home">
+        
+        <div class="left">
+            <div class="small">E-commerce</div>
+            <div class="big">produits de <br> beauté & <br>cosmétiques</div>
+            <button>En savoir plus</button>
+        </div>
+        <!-- <div class="right"> -->
+            <img src="images/bannieres/home3.jpg" alt="">
+        <!-- </div> -->
+    </section>
+    <section class="produit">
+        <h4>nos <span >p</span>roduits</h4>
+
+        <div class="container swiper">
+            <div class="swiper-wrapper cont">
+                 <div class="swiper-slide bloc">
+                     <img src="images/bannieres/img1.jpg" alt="">
+                     <h5>Lorem ipsum dolor </h5>
+                 </div>
+                 <div class="swiper-slide bloc">
+                        <img src="images/produits/img2.webp" alt="">
+                        <h5>Lorem ipsum dolor </h5>
+                 </div>
+                 <div class="swiper-slide bloc">
+                     <img src="images/soin-visage/img1.jpg" alt="">
+                     <h5>Lorem ipsum dolor </h5>
+                 </div>
+                 <div class="swiper-slide bloc">
+                     <img src="images/bannieres/img2.jpg" alt="">
+                     <h5>Lorem ipsum dolor </h5>
+                 </div>
+                 <div class="swiper-slide bloc">
+                     <img src="images/produits/img3.webp" alt="">
+                     <h5>Lorem ipsum dolor </h5>
+                 </div>
+                 <div class="swiper-slide bloc">
+                     <img src="images/soin-visage/img2.jpg" alt="">
+                     <h5>Lorem ipsum dolor </h5>
+                 </div>
+                 <div class="swiper-slide bloc">
+                     <img src="images/bannieres/img4.jpg" alt="">
+                     <h5>Lorem ipsum dolor </h5>
+                 </div>
+                 <div class="swiper-slide bloc">
+                     <img src="images/produits/img4.webp" alt="">
+                     <h5>Lorem ipsum dolor </h5>
+                 </div>
+                 <div class="swiper-slide bloc">
+                     <img src="images/soin-visage/img3.jpg" alt="">
+                     <h5>Lorem ipsum dolor </h5>
+                 </div>
+                 <div class="swiper-slide bloc">
+                     <img src="images/bannieres/img6.webp" alt="">
+                     <h5>Lorem ipsum dolor </h5>
+                 </div>
+                 <div class="swiper-slide bloc">
+                     <img src="images/produits/img6.jpg" alt="">
+                     <h5>Lorem ipsum dolor </h5>
+                 </div>
+                 <div class="swiper-slide bloc">
+                     <img src="images/soin-visage/img4.jpg" alt="">
+                     <h5>Lorem ipsum dolor </h5>
+                 </div>
+              </div>
+           <!-- <div class="swiper-pagination"></div> -->
+
+        </div>
+    </section>
+    <section class="skin">
+        <h4>produits pour la peau</h4>
+        <div class="skin-first">
+            <div class="box-first">
+                 <img src="images/produits/img1.webp" alt="" class="produit-image">
+             <div class="info-produit">
+                <div class="nom">beauté gamme</div>
+                <div class="info">
+                    <div class="price">2000 FCFA</div>
+                    <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                </div>
+             </div>
+            </div>
+            <div class="box-first">
+                 <img src="images/produits/img7.jpg" alt="" class="produit-image">
+             <div class="info-produit">
+                <div class="nom">beauté</div>
+                <div class="info">
+                    <div class="price">3000 FCFA</div>
+                    <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                </div>
+             </div>
+            </div>
+            <div class="box-first">
+                 <img src="images/produits/img2.webp" alt="" class="produit-image">
+             <div class="info-produit">
+                <div class="nom">lip</div>
+                <div class="info">
+                    <div class="price">2500 FCFA</div>
+                    <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                </div>
+             </div>
+            </div>
+            <div class="box-first">
+                 <img src="images/produits/img3.webp" alt="" class="produit-image">
+             <div class="info-produit">
+                <div class="nom">nova</div>
+                <div class="info">
+                    <div class="price">2000 FCFA</div>
+                    <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                </div>
+             </div>
+            </div>
+            <div class="box-first">
+                 <img src="images/produits/img4.webp" alt="" class="produit-image">
+             <div class="info-produit">
+                <div class="nom">beauté gamme</div>
+                <div class="info">
+                    <div class="price">5500 FCFA</div>
+                    <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+             </div>  
+             </div>
+            </div>
+            <div class="box-first">
+                 <img src="images/produits/img5.jpg" alt="" class="produit-image">
+             <div class="info-produit">
+                <div class="nom">beauté gamme</div>
+                <div class="info">
+                    <div class="price">5000 FCFA</div>
+                    <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                </div>
+             </div>
+            </div>
+            <div class="box-first">
+                 <img src="images/produits/img6.jpg" alt="" class="produit-image">
+             <div class="info-produit">
+                <div class="nom">soin</div>
+                <div class="info">
+                    <div class="price">4000 FCFA</div>
+                    <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                </div>
+             </div>
+            </div>
+            <div class="box-first">
+                 <img src="images/produits/img7.jpg" alt="" class="produit-image">
+             <div class="info-produit">
+                <div class="nom">beauté gamme</div>
+                <div class="info">
+                    <div class="price">4500 FCFA</div>
+                    <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                </div>
+             </div>
+            </div>
+            <div class="box-first">
+                 <img src="images/produits/img8.jpg" alt="" class="produit-image">
+             <div class="info-produit">
+                <div class="nom">parfum</div>
+                <div class="info">
+                    <div class="price">1000 FCFA</div>
+                    <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                </div>
+             </div>
+            </div>
+            <div class="box-first">
+                 <img src="images/produits/img9.jpg" alt="" class="produit-image">
+             <div class="info-produit">
+                <div class="nom">ideal</div>
+                <div class="info">
+                    <div class="price">1500 FCFA</div>
+                    <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                </div>
+             </div>
+            </div>
+            <div class="box-first">
+                 <img src="images/produits/img10.jpg" alt="" class="produit-image">
+             <div class="info-produit">
+                <div class="nom">royal</div>
+                <div class="info">
+                    <div class="price">3500 FCFA</div>
+                    <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                </div>
+             </div>
+            </div>
+            <div class="box-first">
+                 <img src="images/produits/img11.jpg" alt="" class="produit-image">
+             <div class="info-produit">
+                <div class="nom">ideal</div>
+                <div class="info">
+                    <div class="price">4000 FCFA</div>
+                    <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                </div>
+             </div>
+            </div>
+        </div>
+    </section>
+    <section class="skin">
+        <h4>soins de visage</h4>
+        <div class="skin-first">
+            <div class="box-first">
+                <img src="images/soin-visage/img1.jpg" alt="" class="produit-image">
+                <div class="info-produit">
+                    <div class="nom">face</div>
+                    <div class="info">
+                        <div class="price">3000 FCFA</div>
+                        <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box-first">
+                <img src="images/soin-visage/img2.jpg" alt="" class="produit-image">
+                <div class="info-produit">
+                    <div class="nom">face</div>
+                    <div class="info">
+                        <div class="price">3000 FCFA</div>
+                        <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box-first">
+                <img src="images/soin-visage/img3.jpg" alt="" class="produit-image">
+                <div class="info-produit">
+                    <div class="nom">face</div>
+                    <div class="info">
+                        <div class="price">3000 FCFA</div>
+                        <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box-first">
+                <img src="images/soin-visage/img4.jpg" alt="" class="produit-image">
+                <div class="info-produit">
+                    <div class="nom">face</div>
+                    <div class="info">
+                        <div class="price">3000 FCFA</div>
+                        <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box-first">
+                <img src="images/soin-visage/img5.jpg" alt="" class="produit-image">
+                <div class="info-produit">
+                    <div class="nom">face</div>
+                    <div class="info">
+                        <div class="price">3000 FCFA</div>
+                        <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box-first">
+                <img src="images/soin-visage/img6.jpg" alt="" class="produit-image">
+                <div class="info-produit">
+                    <div class="nom">face</div>
+                    <div class="info">
+                        <div class="price">3000 FCFA</div>
+                        <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box-first">
+                <img src="images/soin-visage/img7.jpg" alt="" class="produit-image">
+                <div class="info-produit">
+                    <div class="nom">face</div>
+                    <div class="info">
+                        <div class="price">3000 FCFA</div>
+                        <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="skin">
+        <h4>makeup</h4>
+        <div class="skin-first">
+            <div class="box-first">
+                <img src="images/bannieres/img1.jpg" alt="" class="produit-image">
+                <div class="info-produit">
+                    <div class="nom">makeup</div>
+                    <div class="info">
+                        <div class="price">1000 FCFA</div>
+                        <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box-first">
+                <img src="images/bannieres/img2.jpg" alt="" class="produit-image">
+                <div class="info-produit">
+                    <div class="nom">makeup</div>
+                    <div class="info">
+                        <div class="price">1000 FCFA</div>
+                        <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box-first">
+                <img src="images/bannieres/img3jpg.jpg" alt="" class="produit-image">
+                <div class="info-produit">
+                    <div class="nom">makeup</div>
+                    <div class="info">
+                        <div class="price">1000 FCFA</div>
+                        <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box-first">
+                <img src="images/bannieres/img4.webp" alt="" class="produit-image">
+                <div class="info-produit">
+                    <div class="nom">makeup</div>
+                    <div class="info">
+                        <div class="price">1000 FCFA</div>
+                        <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box-first">
+                <img src="images/bannieres/img6.webp" alt="" class="produit-image">
+                <div class="info-produit">
+                    <div class="nom">makeup</div>
+                    <div class="info">
+                        <div class="price">1000 FCFA</div>
+                        <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box-first">
+                <img src="images/bannieres/img7.jpg" alt="" class="produit-image">
+                <div class="info-produit">
+                    <div class="nom">makeup</div>
+                    <div class="info">
+                        <div class="price">1000 FCFA</div>
+                        <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box-first">
+                <img src="images/bannieres/img8.jpg" alt="" class="produit-image">
+                <div class="info-produit">
+                    <div class="nom">makeup</div>
+                    <div class="info">
+                        <div class="price">1000 FCFA</div>
+                        <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box-first">
+                <img src="images/bannieres/img9.jpg" alt="" class="produit-image">
+                <div class="info-produit">
+                    <div class="nom">makeup</div>
+                    <div class="info">
+                        <div class="price">1000 FCFA</div>
+                        <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box-first">
+                <img src="images/bannieres/img10.jpg" alt="" class="produit-image">
+                <div class="info-produit">
+                    <div class="nom">makeup</div>
+                    <div class="info">
+                        <div class="price">1000 FCFA</div>
+                        <div class="con" onclick="addToCart(this.parentElement.parentElement.parentElement)">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-section about">
+                <h5>À propos de nous</h5>
+                <p>Bienvenue chez Skin-Cosmetics, votre destination en ligne pour des <br>produits de beauté et cosmétiques de qualité. Nous nous engageons <br> à offrir une expérience d'achat exceptionnelle avec une large gamme <br> de produits adaptés à tous les types de peau.</p>
+       </div>
+        <div class="footer-content">
+            
+            <div class="footer-section links">
+                <h6>Liens rapides</h6>
+                <ul>
+                    <li><a href="#">Accueil</a></li>
+                    <li><a href="#">Produits</a></li>
+                    <li><a href="#">Soins de la peau</a></li>
+                    <li><a href="#">Makeup</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h6>Contactez-nous</h6>
+                <p>Email: contact@skin-cosmetics.com</p>
+                <p>Téléphone: +221 77 776 76</p>
+                <p>Adresse: Sénégal, Dakar</p>
+                <div class="icon">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-tiktok"></i>
+                </div>
+            </div>
+        </div>
+        <p class="copy">&copy; 2025 Skin-Cosmetics. Tous droits réservés.</p>
+    </footer>
+    <div class="cart-model" id="cart-model">
+        <div class="cart-head">
+            <h2>votre panier</h2>
+            <button id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul id="cart-item">
+
+        </ul>
+        <div class="cart-total">Total: <span id="total-price">0 </span>F CFA</div>
+        <button class="checkout-btn">Passer à la caisse</button>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
