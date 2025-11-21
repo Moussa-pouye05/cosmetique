@@ -12,22 +12,30 @@
     <header>
         <div class="logo">skin-cosmetics</div>
         <div class="liens">
-            <ul>
-                    <li><a href="#">Accueil</a></li>
-                    <li><a href="#">Produits</a></li>
-                    <li><a href="#">Soins de la peau</a></li>
-                    <li><a href="#">Makeup</a></li>
-                    <li><a href="#">Contact</a></li>
-                </ul>
+            <div class="open">
+             <i class="fa-solid fa-list" id="menu"></i>
+            </div>
+           
+           
+            <ul class="nav-bar">
+                <div class="close">
+                  <i class="fa-solid fa-xmark" id="close"></i>
+                </div>
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#produit">Produits</a></li>
+                    <li><a href="#peau">Soins de la peau</a></li>
+                    <li><a href="#makeup">Makeup</a></li>
+                    <li><a href="#footer">Contact</a></li>
+            </ul>
         </div>
-        <div class="cart">
-            <i class="fa-solid fa-cart-shopping cart-icon"></i>
-            <span class="number" id="cart-count">0</span>
+        <div class="cart" id="carts">
+            <i class="fa-solid fa-cart-shopping cart-icon" id="cart-icon"></i>
+            <span class="number" id="cart-count"><span class="sous-number">0</span></span>
             <span class="panier">Panier</span>
         </div>
     </header>
     
-    <section class="home">
+    <section class="home" id="home">
         
         <div class="left">
             <div class="small">E-commerce</div>
@@ -38,7 +46,7 @@
             <img src="images/bannieres/home3.jpg" alt="">
         <!-- </div> -->
     </section>
-    <section class="produit">
+    <section class="produit" id="produit">
         <h4>nos <span >p</span>roduits</h4>
 
         <div class="container swiper">
@@ -96,7 +104,7 @@
 
         </div>
     </section>
-    <section class="skin">
+    <section class="skin" id="peau">
         <h4>produits pour la peau</h4>
         <div class="skin-first">
             <div class="box-first">
@@ -245,7 +253,7 @@
             </div>
         </div>
     </section>
-    <section class="skin">
+    <section class="skin item" id="face">
         <h4>soins de visage</h4>
         <div class="skin-first">
             <div class="box-first">
@@ -334,7 +342,7 @@
             </div>
         </div>
     </section>
-    <section class="skin">
+    <section class="skin item" id="makeup">
         <h4>makeup</h4>
         <div class="skin-first">
             <div class="box-first">
@@ -447,7 +455,7 @@
             </div>
         </div>
     </section>
-    <footer>
+    <footer id="footer" class="item">
         <div class="footer-section about">
                 <h5>À propos de nous</h5>
                 <p>Bienvenue chez Skin-Cosmetics, votre destination en ligne pour des <br>produits de beauté et cosmétiques de qualité. Nous nous engageons <br> à offrir une expérience d'achat exceptionnelle avec une large gamme <br> de produits adaptés à tous les types de peau.</p>
@@ -457,11 +465,11 @@
             <div class="footer-section links">
                 <h6>Liens rapides</h6>
                 <ul>
-                    <li><a href="#">Accueil</a></li>
-                    <li><a href="#">Produits</a></li>
-                    <li><a href="#">Soins de la peau</a></li>
-                    <li><a href="#">Makeup</a></li>
-                    <li><a href="#">Contact</a></li>
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#produit">Produits</a></li>
+                    <li><a href="#peau">Soins de la peau</a></li>
+                    <li><a href="#face">Makeup</a></li>
+                    <li><a href="#footer">Contact</a></li>
                 </ul>
             </div>
             <div class="footer-section contact">

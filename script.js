@@ -1,11 +1,31 @@
+  const menu = document.getElementById("menu")
+  const close = document.getElementById("close")
+  const navBar = document.querySelector(".nav-bar")
+  menu.onclick = () =>{
+   navBar.classList.add("open-navBar")
+   menu.style.display = "none"
+   close.style.display = "block"
+  }
+  close.onclick = () =>{
+    navBar.classList.remove("open-navBar")
+    close.style.display = "none"
+    menu.style.display = "block"
+  }
+
  //cart
  let cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
  let total = 0
  let itemCount = 0
  
+ function removeItem(name){
+   cartItems = cartItems.filter((item) => item.name !== name)
+  updateLocalStorage()
+  updateCardDisplay()
+ }
  function updateLocalStorage() {
     localStorage.setItem('cartItems', JSON.stringify(cartItems));
  }
+ 
  function addToCart(product) {
    const name = product.querySelector(".nom").textContent
    const priceText = product.querySelector(".price").textContent
@@ -23,9 +43,43 @@
            });
     }
     updateLocalStorage();
-    // calculateTotal();
     updateCardDisplay();
+    animateAddToCard(product)
  }
+ function animateAddToCard(element){
+  const carts = document.getElementById("carts");
+  const cartRect = carts.getBoundingClientRect();
+  const rect = element.getBoundingClientRect();
+
+  const flyingItem = document.createElement('div')
+  flyingItem.className = 'flying-item'
+  flyingItem.style.cssText = `
+    position: fixed;
+    z-index: 1000;
+    width: 150px;
+    height: 150px;
+    background-image: url(${element.querySelector(".produit-image").src});
+    background-size: cover;
+    border-radius: 50%;
+    left:${rect.left}px ;
+    top:${rect.top}px ;
+    transition: all .6s ease-in-out;
+    pointer-events: none;
+  `;
+  document.body.appendChild(flyingItem);
+
+  //animation de declenchement
+  setTimeout(() =>{
+    flyingItem.style.transform = "scale(0.5)";
+    flyingItem.style.left = `${cartRect.left + cartRect.width / 2 - 50}px`;
+    flyingItem.style.top = `${cartRect.top + cartRect.height / 2 - 100}px`;
+    flyingItem.style.opacity = "0"
+  },50)
+ }
+ //supprimer apres la fin de l'animation
+ setTimeout(()=>{
+  flyingItem.remove()
+ },1200)
  function updateCardDisplay(){
   const cartList = document.getElementById('cart-item');
   const totalElement = document.getElementById('total-price');
@@ -48,7 +102,7 @@
               <button onclick="changeQuantity('${item.name}', -1)">-</button>
               <button onclick="changeQuantity('${item.name}', 1)">+</button>
           </div>
-          <button class="remove" onclick="removeItem('${item.name}')">X</button>
+          <button class="remove-item" onclick="removeItem('${item.name}')">X</button>
       `;
       cartList.appendChild(li);
     })
@@ -57,8 +111,24 @@
     console.log(itemCount);
     
  }
-
- 
+  
+ //fonction pour changer la quantite
+ function changeQuantity(name,delta){
+  const item = cartItems.find((item) => item.name === name)
+  if(item){
+    item.quantity +=delta
+    if(item.quantity <= 0){
+      removeItem(name)
+    }else{
+      updateLocalStorage()
+      updateCardDisplay()
+    }
+  }
+ }
+ //charger la carte lors de l'actualisation de la page cad ne pas mettre a 0 le itemCount
+ window.onload = function(){
+  updateCardDisplay()
+ }
  
  cartIcon = document.querySelector('.cart-icon');
  cartModel = document.querySelector('.cart-model');
@@ -85,6 +155,8 @@
     },
      breakpoints: {
         0: { slidesPerView: 1 },    // mobile
+        300: { slidesPerView: 1 },    // mobile
+        400: { slidesPerView: 1 },    // mobile
         768: { slidesPerView: 2 },  // tablette
         1024: { slidesPerView: 3 }, // desktop
       },
